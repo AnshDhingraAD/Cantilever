@@ -1,0 +1,10 @@
+[{"stream_name":"stderr","time":2.119210387,"data":"/opt/conda/lib/python3.10/site-packages/traitlets/traitlets.py:2930: FutureWarning: --Exporter.preprocessors=[\"nbconvert.preprocessors.ExtractOutputPreprocessor\"] for containers is deprecated in traitlets 5.0. You can pass `--Exporter.preprocessors item` ... multiple times to add items to a list.\n"}
+,{"stream_name":"stderr","time":2.119287558,"data":"  warn(\n"}
+,{"stream_name":"stderr","time":2.123203708,"data":"[NbConvertApp] WARNING | Config option `kernel_spec_manager_class` not recognized by `NbConvertApp`.\n"}
+,{"stream_name":"stderr","time":2.164899645,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3.408708149,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":3.408816401,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":3.409572609,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":3.410019344,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":3.41062788,"data":"[NbConvertApp] Writing 363950 bytes to __results__.html\n"}
+]
